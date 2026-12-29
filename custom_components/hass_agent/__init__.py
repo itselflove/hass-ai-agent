@@ -1,5 +1,6 @@
 """The HASS AI Agent integration."""
 
+from typing_extensions import TypeAlias
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import Platform
 from homeassistant.core import HomeAssistant
@@ -10,7 +11,7 @@ from .llm_client import HassAgentLLMClient
 
 PLATFORMS = [Platform.CONVERSATION]
 
-type HassAgentConfigEntry = ConfigEntry[HassAgentLLMClient]
+HassAgentConfigEntry: TypeAlias = ConfigEntry[HassAgentLLMClient]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: HassAgentConfigEntry) -> bool:

@@ -5,6 +5,7 @@ from typing import Any
 import probatio
 
 from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
+from homeassistant.config_entries import config_entry_flow
 from homeassistant.const import (
     CONF_API_KEY,
     CONF_LLM_HASS_API,

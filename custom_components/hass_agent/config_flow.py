@@ -53,7 +53,8 @@ async def _validate_input(hass: HomeAssistant, data: dict[str, Any]) -> None:
     await client.async_test_connection()
 
 
-class HassAgentConfigFlow(ConfigFlow, domain=DOMAIN):
+@config_entry_flow.register_flow_handler(DOMAIN)
+class HassAgentConfigFlow(ConfigFlow):
     """Handle a config flow for HASS AI Agent."""
 
     VERSION = 1

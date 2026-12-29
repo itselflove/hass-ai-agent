@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Internal planning docs (not for public repo)
+PLAN.md
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# QA tooling (not needed for runtime)
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/

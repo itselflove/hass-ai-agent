@@ -1,0 +1,15 @@
+{
+  "domain": "hass_agent",
+  "name": "HASS AI Agent",
+  "categories": ["ai_voice.ai_models"],
+  "codeowners": ["@itselflove"],
+  "config_flow": true,
+  "connectivity": ["network"],
+  "dependencies": ["conversation"],
+  "documentation": "https://github.com/itselflove/hass-ai-agent",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/itselflove/hass-ai-agent/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

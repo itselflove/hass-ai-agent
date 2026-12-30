@@ -5,11 +5,9 @@ from typing import Any
 import probatio
 
 from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
-from homeassistant.config_entries import config_entry_flow
 from homeassistant.const import (
     CONF_API_KEY,
     CONF_LLM_HASS_API,
-    CONF_MAX_TOKENS,
     CONF_MODEL,
     CONF_NAME,
     CONF_PROMPT,
@@ -34,6 +32,7 @@ from homeassistant.helpers.selector import (
 
 from .const import (
     CONF_BASE_URL,
+    CONF_MAX_TOKENS,
     CONF_TEMPERATURE,
     DEFAULT_BASE_URL,
     DEFAULT_LLM_HASS_API,
@@ -54,8 +53,7 @@ async def _validate_input(hass: HomeAssistant, data: dict[str, Any]) -> None:
     await client.async_test_connection()
 
 
-@config_entry_flow.register_flow_handler(DOMAIN)
-class HassAgentConfigFlow(ConfigFlow):
+class HassAgentConfigFlow(ConfigFlow, domain=DOMAIN):
     """Handle a config flow for HASS AI Agent."""
 
     VERSION = 1
